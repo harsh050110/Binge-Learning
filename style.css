@@ -1,0 +1,617 @@
+/* ===== Global Styles ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #291037;
+  color: #fff;
+  line-height: 1.6;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #35055b;
+  padding: 20px 60px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.logo{
+  width:80px;
+  height:80px;
+  img{
+    width:80px;
+    height:80px;
+  }
+  background-color: #35055b;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 35px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #d11f93;
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* ===== Hero Section ===== */
+.hero {
+  background: url(/Assets/background1.jpeg);
+  display: flex;
+  width: 100%;        /* take full width */
+  height: 600px;
+  background-size: cover;
+  align-items: center; /* vertical center */
+  justify-content: center;
+  padding: 0 50px;
+  margin-top: 80px;
+  gap: 50px;          /* space between text and image */
+}
+
+.hero-content, .hero-img {
+  flex: 1;            /* each takes half width */
+}
+
+.hero-content h1 {
+  font-size: 40px;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+.hero-content p {
+  font-size: 18px;
+  color: #e0cce8;
+  margin-bottom: 25px;
+  max-width: 90%;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: flex-start; /* align buttons with text */
+}
+
+.hero-img {
+  display: flex;
+  align-items: center;
+  justify-content: center; /* center image in the right half */
+}
+
+.hero-img img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 15px; /* optional, for style */
+}
+
+.btn {
+  background: linear-gradient(90deg, #8b2174, #000000);
+  color: white;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: linear-gradient(90deg, #8b2174, #000000);
+}
+
+.btn-outline {
+  background: linear-gradient(90deg, #8b2174, #000000);
+}
+
+.btn-outline:hover {
+  background: #d11f93;
+  color: white;
+}
+
+
+/* ===== Why Section ===== */
+.why-section {
+  background: url(/Assets/background1.jpeg);
+  background-size: cover;
+  padding: 80px 60px;
+  text-align: center;
+}
+
+.why-section h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #d11f93;
+  text-transform: uppercase;
+}
+
+
+.why-container {
+  display: flex;
+  align-items: center;   
+  justify-content: center;
+  gap: 50px;           
+  flex-wrap: wrap;   
+}
+
+
+.whyheroimg {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.whyheroimg img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 15px; 
+}
+/* Why we learning */
+.why-cards { 
+  flex: 1; 
+  display: grid;
+   grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+   } 
+   .courses{
+    background-image: url(Assets/background2.jpg);
+   }
+   .card {
+     height: 150px;
+      background: #291037;
+       padding: 20px;
+        border-radius: 15px;
+         color: #fff; 
+         font-size: 18px;
+          display: flex;
+           flex-direction: column;
+            align-items: center;
+             justify-content: center;
+              transition: 0.3s;
+               text-align: center;
+               } 
+               .card:hover { 
+                background: #8b2174; 
+                transform: translateY(-5px);
+               }
+/* Cards */
+.courses {
+  padding: 80px 60px;
+  background: url(Assets/background2.jpg);
+  background-size: cover;
+  text-align: center;
+}
+
+.courses h2 {
+  font-size: 32px;
+  color: #d11f93;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+}
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  justify-items: center;
+}
+
+/* Card Styling */
+.course-card {
+  width: 250px;
+  background: #35055b;
+  border-radius: 15px;
+  padding: 20px;
+  color: white;
+  text-align: center;
+  transition: 0.3s;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.course-card img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.course-card h1 {
+  font-size: 20px;
+  margin: 0;
+}
+
+.course-card button {
+  margin-top: auto;
+  padding: 10px 15px;
+  background: #d11f93;
+  border: none;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.course-card button:hover {
+  background: #ff30b7;
+}
+
+.course-card:hover {
+  transform: scale(1.05);
+  background: #8b2174;
+}
+
+/* Responsive: 2 columns on medium screens, 1 column on small screens */
+@media screen and (max-width: 1024px) {
+  .course-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .course-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* ===== Students Work ===== */
+/* Section */
+.work-section h2{
+    font-size: 32px;
+  margin-bottom: 40px;
+  color: #d11f93;
+  justify-content: center;
+  align-items: center;
+  text-transform: uppercase;
+}
+.work-section{
+  background-image: url(Assets/background2.jpg);
+  background-size: cover;
+  padding: 80px 60px;
+  text-align: center;
+}
+
+.work h2 {
+  color: #d11f93;
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+
+/* Slider wrapper */
+.work-slider {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Track animation */
+.slide-track {
+  display: flex;
+  gap: 30px;
+  width: calc(250px * 10); /* Adjust based on images */
+  animation: scroll 18s linear infinite;
+}
+
+/* Card */
+.work-item {
+  width: 250px;
+  height: 250px;
+  background: #291037;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.work-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Hover effect */
+.work-item:hover {
+  transform: scale(1.1);
+  transition: 0.4s ease;
+}
+
+/* Animation keyframes — FIXED */
+@keyframes scroll {
+  0% {
+    transform: translateX(0);   /* Start at normal position */
+  }
+  100% {
+    transform: translateX(-50%); /* Move left */
+  }
+}
+
+
+
+/* ===== Testimonials ===== */
+.testimonials {
+  padding: 80px 60px;
+  background-image: url(Assets/background2.jpg);
+  background-repeat: no-repeat;
+  text-align: center;
+}
+
+.testimonials h2 {
+  color: #d11f93;
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.testimonial-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap:35px;
+}
+
+.testimonial {
+  display:grid;
+   height:250px;
+  width:300px;
+  overflow: hidden;
+  align-items: center;
+  flex-direction: column;
+  gap:35px;
+  justify-items: center;
+  grid-template-columns: repeat(auto-fit,minmax(300,1fr));
+  background: #35055b;
+  padding: 25px 30px;
+  border-radius: 15px;
+  font-style: italic;
+}
+
+.testimonial h4 {
+  margin-top: 15px;
+  color: #d11f93;
+  font-weight: 500;
+}
+
+/* ===== Contact Section ===== */
+.contact {
+  padding: 80px 60px;
+  background-image: url(Assets/background2.jpg);
+  background-repeat: no-repeat;
+  text-align: center;
+}
+
+.contact h2 {
+  color: #d11f93;
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.contact-form {
+  display: grid;
+  gap: 20px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.contact-form input,
+.contact-form button {
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+
+.contact-form input {
+  background: #291037;
+  color: #fff;
+}
+
+.contact-form button {
+  background: #d11f93;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background: #8b2174;
+}
+
+/* ===== Footer ===== */
+.footer {
+    max-width: var(--max-width);
+    margin: auto;
+    padding: 50px 40px;
+    background: linear-gradient(180deg, #240418, #1b0510);
+    border-radius: 4px;
+}
+
+.footer .top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+/* LOGO */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex: 0 0 200px;
+}
+
+.logo1 {
+  img{
+    width: 150px;
+    height:150px;
+  } ;
+}
+
+.name {
+    color: var(--accent);
+    font-weight: 700;
+    font-family: "Montserrat";
+}
+
+.small {
+    font-size: 12px;
+    color: var(--link);
+    font-weight: 400;
+}
+
+/* NAVIGATION */
+.nav-columns {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    min-width: 280px;
+}
+
+.col h4 {
+    color: var(--accent);
+    font-family: "Montserrat";
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.col ul li {
+    margin: 8px 0;
+    color: var(--link);
+    font-size: 14px;
+}
+
+/* NEWSLETTER */
+.newsletter {
+    min-width: 280px;
+}
+
+.newsletter h3 {
+    font-family: "Montserrat";
+    color: var(--accent);
+    margin-bottom: 12px;
+}
+
+.lead {
+    color: var(--link);
+    margin-bottom: 16px;
+}
+
+.subscribe-row {
+    display: flex;
+    gap: 12px;
+}
+
+.subscribe-row input {
+    flex: 1;
+    padding: 14px;
+    background: var(--accent);
+    border-radius: 12px;
+    border: none;
+    font-weight: 600;
+}
+
+.subscribe-row button {
+    background: var(--accent);
+    padding: 12px 22px;
+    border-radius: 28px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.privacy {
+    font-size: 12px;
+    color: var(--link);
+    margin-top: 10px;
+}
+
+/* DIVIDER */
+.divider {
+    margin: 35px 0 20px;
+    border-top: 1px solid var(--hr);
+}
+
+/* SOCIAL ICONS */
+.socials {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social-btn {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    border: 2px solid rgba(255,255,255,0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    color: var(--accent);
+    transition: 0.2s ease;
+}
+
+.social-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+/* COPYRIGHT */
+copyright {
+    text-align: center;
+}
+
+copyright, .copyright {
+    text-align: center;
+    color: var(--accent);
+    font-family: "Montserrat";
+    margin-top: 5px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 880px) {
+    .subscribe-row {
+        flex-direction: column;
+    }
+    .subscribe-row button {
+        width: 100%;
+    }
+    .socials {
+        gap: 14px;
+    }
+}
